@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site, or with `--runtime docker|podman|kubernetes|lando|docksal` on that runtime, at the address the build prints, (the backend at /typo3); --install sets TYPO3 13.4 LTS up",
+  "\"` runs the typo3 console (vendor/bin/typo3) in it,",
+  "` says what the site is; `--run \"",
+  "` sets up webship-js with the TYPO3 step pack; `--run` runs the suite.",
+  "`bash cmd-tools-testing.sh",
+  "`bash cmd-tools-typo3-cli.sh",
+  "`bash cmd-typo3-project.sh",
+  "in a container like every other project: on DDEV by default, at https://"
+]

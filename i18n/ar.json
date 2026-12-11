@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos)،",
+  ".ddev.site, or with `--runtime docker|podman|kubernetes|lando|docksal` on that runtime, at the address the build prints, (the backend at /typo3); --install sets TYPO3 13.4 LTS up": ".ddev.site، أو بـ `--runtime docker|podman|kubernetes|lando|docksal` على بيئة التشغيل تلك، على العنوان الذي يطبعه البناء، (الواجهة الخلفية على /typo3)؛ ويجهّز --install نظام TYPO3 13.4 LTS",
+  "\"` runs the typo3 console (vendor/bin/typo3) in it,": "\"` يشغّل واجهة أوامر typo3 (vendor/bin/typo3) فيه،",
+  "` says what the site is; `--run \"": "` يبيّن ماهية الموقع؛ و`--run \"",
+  "` sets up webship-js with the TYPO3 step pack; `--run` runs the suite.": "` يجهّز webship-js مع حزمة خطوات TYPO3؛ ويشغّل `--run` مجموعة الاختبارات.",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "`bash cmd-tools-typo3-cli.sh": "`bash cmd-tools-typo3-cli.sh",
+  "`bash cmd-typo3-project.sh": "`bash cmd-typo3-project.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "TYPO3": "TYPO3"
+}
