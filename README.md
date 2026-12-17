@@ -1,5 +1,9 @@
 # @webship.co/workspace-typo3
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-typo3) · [GitHub](https://github.com/webship/workspace-typo3) · [Issues](https://github.com/webship/workspace-typo3/issues) · [Releases](https://github.com/webship/workspace-typo3/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/typo3) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 TYPO3 for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder
 that makes a real TYPO3 site in a container, a typo3 console tool for the sites it built, the default
 accounts, the [TYPO3 step pack](https://github.com/webship/typo3-steps) wired into the
@@ -12,15 +16,17 @@ the row menus the core draws (start, stop, launch, backup, clone, remove, tests)
 It is made from the reference platform plugin,
 [`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-typo3   # npm install into the dashboard
+bash core/scripts/plugins.sh --require @webship.co/workspace-typo3   # npm install into the dashboard
 bash core/scripts/plugins.sh --activate typo3                            # plugins.typo3 in settings.yml
 bash core/scripts/plugins.sh --install typo3                             # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure typo3                           # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require typo3 --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -79,6 +85,17 @@ A workspace that knows none of this (Webship Workspace 1.0.8 and older) ignores 
 
 The `workspacePlugin` block in `package.json` is the manifest the installer reads.
 
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of TYPO3 (the build makes them with its own tools).
+
+| User | Role in TYPO3 | What they can do |
+| --- | --- | --- |
+| `administrator` | admin (+ system maintainer) | Everything in the backend |
+| `editor` | backend user group (custom, e.g. Editors) | Pages and content the group allows |
+
+Roles as TYPO3 documents them: https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/Administration/UserManagement/BackendPrivileges/Index.html
+
 ## The commands
 
 Run them from a sites folder. `--help` is safe on both.
@@ -113,7 +130,6 @@ and points the search results at the templates of Indexed Search.
 
 TYPO3 asks for an administrator password of 8 characters or more, with an upper and a lower case
 letter, a digit and a sign: the setup stops when the workspace account's does not pass.
-
 
 ### Runtimes
 
